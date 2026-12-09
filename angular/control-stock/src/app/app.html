@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  <div class="almacen">
+    <table> 
+      <tr>
+        <th>ID</th>
+      <th>Producto</th>
+      <th>Stock</th>
+      <th>Almacen</th>
+    </tr>
+      @for(producto of productos; track $index){
+      <tr>
+        <td>{{ producto.id }}</td>
+        <td>{{ producto.nombre }}</td>
+        <td>{{ producto.stock }} </td>
+        <td>  <button (click)="aumentarStock(producto)">+</button><button (click)="reducirStock(producto)">-</button></td>
+      </tr>
+      }
+    </table>
+  </div>
+</body>
+</html>

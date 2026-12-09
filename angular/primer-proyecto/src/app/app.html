@@ -1,0 +1,23 @@
+<h1>{{ titulo }}</h1>
+<p>Estamos aprendiendo Angular.</p>
+
+<p>Valor actual: {{ contador }}</p>
+
+<button (click)="incrementar()">+1</button>
+<button (click)="decrementar()">-1</button>
+<button (click)="reiniciar()">Reiniciar</button>
+
+@if (contador > 0) {
+  <p>El contador es positivo.</p>
+} @else if (contador < 0) {
+  <p>El contador es negativo.</p>
+} @else {
+  <p>El contador vale cero.</p>
+}
+<h2>Módulos profesionales</h2>
+
+<ul>
+  @for (modulo of modulos; track $index) {
+    <li>{{ modulo }}</li>
+  }
+</ul>

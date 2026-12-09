@@ -1,0 +1,19 @@
+.producto {
+  display: grid;
+  grid-template-columns: 2fr 500px;
+  grid-template-areas:
+    "nombre nombre"
+    "precio stock";
+  align-items: center;
+  border: 1px solid black;
+}
+
+.nombre {
+  grid-area: nombre;
+}
+.precio {
+  grid-area: precio;
+}
+.stock {
+  grid-area: stock;
+}

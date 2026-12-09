@@ -8,4 +8,4 @@ const boton = document.querySelector("button");
 boton.onclick = pulsar;
 
 const divs = document.getElementsByClassName("div2")
-
+for(const divs on )
